@@ -1,0 +1,16 @@
+{
+    "name": "gjs-tms/application",
+    "description": "GJS Training Management System",
+    "authors": [
+        {
+            "name": "Dion",
+            "email": "rrmahardika123@gmail.com"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.12",
+        "phpoffice/phpword": "^1.4",
+        "dompdf/dompdf": "^3.1",
+        "endroid/qr-code": "^6.0"
+    }
+}

@@ -1,0 +1,69 @@
+/* GJS professional theme – add-on; official GJS image files are never changed. */
+:root{--gjs-navy:#142b50;--gjs-blue:#24558e;--gjs-ink:#17283e;--gjs-muted:#54657b;--gjs-line:#dce4ee;--gjs-surface:#f4f7fb;--gjs-white:#fff;--gjs-shadow:0 5px 20px rgba(20,43,80,.07)}
+@media screen {
+body.gjs-modern-login,body.public-page{font-family:'Segoe UI',Arial,sans-serif;color:var(--gjs-ink);background:var(--gjs-surface);background-image:none;box-sizing:border-box}
+body.gjs-modern-login * ,body.public-page *{box-sizing:border-box}
+body.gjs-modern-login [hidden],body.public-page [hidden]{display:none!important}
+body.gjs-modern-login{margin:0;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:stretch;min-height:100vh;gap:0;padding:0}
+.gjs-modern-login .intro{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-height:100%;width:auto;max-width:none;padding:clamp(32px,6vw,94px);background:linear-gradient(145deg,#10223f,#214b7b);color:#fff;border:0;border-radius:0;overflow:hidden;box-shadow:none;text-align:left}
+.gjs-modern-login .intro::after{content:'';position:absolute;inset:auto -125px -180px auto;width:420px;height:420px;border:1px solid rgba(255,255,255,.13);border-radius:50%;box-shadow:0 0 0 52px rgba(255,255,255,.045),0 0 0 110px rgba(255,255,255,.035);z-index:-1;pointer-events:none}
+.gjs-modern-login .intro .eyebrow{color:#fff;letter-spacing:1.1px;font-size:13px;font-weight:700;margin-bottom:30px}
+.gjs-modern-login .intro>small{font-size:12px;font-weight:700;letter-spacing:2px;color:#bcd1ec}
+.gjs-modern-login .intro h1{font-size:clamp(30px,4vw,56px);line-height:1.12;letter-spacing:-1.4px;margin:15px 0 14px;color:#fff;text-shadow:none}
+.gjs-modern-login .intro>p{font-size:16px;color:#d4e2f4;max-width:440px;line-height:1.65;margin:0 0 26px}
+.gjs-login-features{display:grid;gap:12px;width:100%;max-width:470px;margin:0 0 26px}
+.gjs-login-features>div{display:flex;align-items:center;gap:13px;padding:13px 15px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:10px}
+.gjs-login-features strong,.gjs-login-features small{display:block;color:#fff;line-height:1.45;font-size:14px}
+.gjs-login-features small{font-size:12px;color:#c3d5ea;font-weight:400;letter-spacing:0}
+.gjs-login-features .gjs-feature-icon{flex:0 0 36px;height:36px;display:grid;place-items:center;border-radius:8px;font-size:12px;background:rgba(255,255,255,.13);color:#fff;font-weight:700}
+.gjs-modern-login .intro .gjs-login-tagline{font-size:11px;letter-spacing:2px;color:#bdcee5;margin-top:12px}
+.gjs-modern-login .login-box{width:min(100% - 48px,490px);max-width:490px;margin:auto;padding:32px;background:#fff;border:1px solid var(--gjs-line);border-radius:16px;box-shadow:var(--gjs-shadow);color:var(--gjs-ink);text-align:left;align-self:center}
+.gjs-modern-login .brand,body.public-page .brand{display:flex;align-items:center;gap:13px;margin-bottom:24px;color:var(--gjs-ink)}
+.gjs-modern-login .brand img,body.public-page .brand img{width:56px;height:56px;object-fit:contain;flex:none;background:#fff;border-radius:5px;box-shadow:none}
+.gjs-modern-login .brand b,body.public-page .brand b{font-size:19px;color:var(--gjs-navy)}
+.gjs-modern-login .brand small,body.public-page .brand small{display:block;color:var(--gjs-muted);font-size:12px}
+.gjs-modern-login h2{font-size:25px;letter-spacing:-.6px;margin:0 0 5px;color:var(--gjs-ink)}
+.gjs-modern-login .muted,body.public-page .muted{font-size:13px;color:var(--gjs-muted);line-height:1.55}
+.gjs-modern-login .auth-steps{display:flex;gap:6px;flex-wrap:wrap;margin:17px 0 11px}
+.gjs-modern-login .auth-steps span{font-size:11px;color:var(--gjs-muted);border:1px solid var(--gjs-line);background:#f6f8fb;padding:6px 9px;border-radius:5px}
+.gjs-modern-login .auth-steps .active,.gjs-modern-login .auth-steps .on{background:#e6effa;color:#174b80;border-color:#b4cce7}
+.gjs-modern-login .roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 18px}
+.gjs-modern-login .roles button{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;min-height:68px;width:auto;background:#fff;color:var(--gjs-muted);border:1px solid var(--gjs-line);border-radius:9px;font-weight:600;font-size:12px;padding:9px 5px;cursor:pointer;box-shadow:none}
+.gjs-modern-login .roles button[aria-pressed=true],.gjs-modern-login .roles button.active,.gjs-modern-login .roles button.on{background:#eaf2fc;color:#174b80;border-color:#729ecb}
+.gjs-modern-login label,body.public-page label{display:block;color:var(--gjs-ink);font-size:13px;font-weight:600;margin:13px 0 0}
+.gjs-modern-login input:not([type=hidden]):not([type=checkbox]),body.public-page input:not([type=hidden]):not([type=checkbox]),body.public-page select{display:block;width:100%;min-height:44px;padding:10px 12px;color:var(--gjs-ink);background:#fff;border:1px solid #cbd7e5;border-radius:8px;font:inherit;font-weight:400;margin-top:6px;box-shadow:none}
+.gjs-modern-login input:focus,body.public-page input:focus,body.public-page select:focus{outline:2px solid #9bbbe3;outline-offset:1px;border-color:var(--gjs-blue)}
+.gjs-modern-login input[readonly]{background:#f0f4f9!important}
+.gjs-modern-login .primary,body.public-page .primary,body.public-page .setup-box button{display:block;width:100%;border:1px solid var(--gjs-navy);background:var(--gjs-navy);color:#fff;border-radius:8px;min-height:45px;font-size:14px;font-weight:700;cursor:pointer;margin:18px 0 9px;box-shadow:none;padding:10px 15px}
+.gjs-modern-login .primary:hover,body.public-page .primary:hover{background:var(--gjs-blue)}
+.gjs-modern-login .gjs-show-password{display:block;margin:8px 0 0 auto;padding:4px 0;border:0;background:none;color:var(--gjs-blue);font-size:12px;cursor:pointer}
+.gjs-modern-login .text-button,body.public-page .text-button,body.public-page a{color:var(--gjs-blue);font-weight:600}
+.gjs-modern-login .signup-row{font-size:13px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.gjs-modern-login .setup-links,.gjs-modern-login .gjs-local-note{font-size:12px;color:var(--gjs-muted);line-height:1.5;margin-top:15px}
+.gjs-modern-login .gjs-local-note{border-top:1px solid var(--gjs-line);padding-top:12px}
+.gjs-modern-login .error,body.public-page .error{background:#fff1f1;color:#9a2630;border:1px solid #f1c5c8;border-radius:8px;padding:11px;font-size:13px;line-height:1.5}
+.gjs-modern-login .success,body.public-page .success{background:#eef8f3;color:#216343;border:1px solid #bddfcb;border-radius:8px;padding:11px;font-size:13px;line-height:1.5}
+body.public-page{min-height:100vh;margin:0;padding:28px 16px;display:flex;align-items:flex-start;justify-content:center}
+body.public-page .public-attendance,body.public-page .setup-box{background:#fff;border:1px solid var(--gjs-line);border-radius:14px;box-shadow:var(--gjs-shadow);padding:clamp(20px,4vw,36px);width:min(100%,650px);max-width:650px;margin:20px auto;color:var(--gjs-ink)}
+body.public-page h1{font-size:26px;color:var(--gjs-ink);letter-spacing:-.5px}
+body.public-page .manual-toggle{display:flex;gap:8px;align-items:center;background:#f1f5fa;padding:10px;border-radius:7px}
+body.public-page .manual-toggle input{width:18px;height:18px;flex:none;margin:0}
+/* Existing TMS layout: cosmetic-only rules, no changes to old menu/data handlers. */
+body.admin-app,body.training-app,body.member-app{font-family:'Segoe UI',Arial,sans-serif;background-color:var(--gjs-surface);background-image:none;color:var(--gjs-ink)}
+body.admin-app #nav,body.training-app #nav,body.member-app #nav{background-color:var(--gjs-navy);background-image:none;color:#edf3fb;box-shadow:2px 0 12px rgba(20,43,80,.08)}
+#nav .gjs-executive-link{display:flex;align-items:center;gap:10px;margin:10px 12px;padding:11px 12px;border:1px solid #7794bb;border-radius:8px;background:#244a77;color:#fff;text-decoration:none;font-weight:600;font-size:13px;line-height:1.35;box-sizing:border-box}
+#nav .gjs-executive-link:hover,#nav .gjs-executive-link:focus-visible{background:#356497;outline:2px solid #a5c5ed;outline-offset:1px}
+#nav .gjs-executive-link svg{flex:none;width:19px;height:19px}
+#v{color:var(--gjs-ink)}
+#v .card{background-color:#fff;color:var(--gjs-ink);border:1px solid var(--gjs-line);border-radius:12px;box-shadow:var(--gjs-shadow)}
+#v .card h1,#v .card h2,#v .card h3{color:var(--gjs-navy);letter-spacing:-.25px}
+#v .card .muted{color:var(--gjs-muted)}
+#v input:not([type=checkbox]):not([type=radio]),#v select,#v textarea{border-radius:7px}
+#v button,#v .btn{border-radius:7px}
+#v table{font-variant-numeric:tabular-nums}
+#v th{font-weight:650}
+#v button:focus-visible,#v a:focus-visible,#v input:focus-visible,#v select:focus-visible{outline:2px solid #6594c8;outline-offset:2px}
+#v .gjs-load-error{margin:20px;padding:24px;line-height:1.6}
+@media(max-width:850px){body.gjs-modern-login{grid-template-columns:minmax(0,1fr)}.gjs-modern-login .intro{padding:26px 24px;min-height:0}.gjs-modern-login .intro .eyebrow{margin-bottom:15px}.gjs-modern-login .intro h1{font-size:30px}.gjs-modern-login .intro>p{margin-bottom:8px}.gjs-login-features,.gjs-modern-login .intro .gjs-login-tagline{display:none}.gjs-modern-login .login-box{margin:24px auto;width:min(100% - 28px,490px);padding:24px}}
+@media(max-width:360px){.gjs-modern-login .login-box{padding:16px}.gjs-modern-login .roles{gap:4px}}
+}
